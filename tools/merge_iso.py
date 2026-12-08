@@ -82,7 +82,8 @@ def main():
         return
 
     out = pycdlib.PyCdlib()
-    out.new_iso9660(interchange_level=3)
+    new_iso = getattr(out, "new_iso9660", None) or out.new  # pycdlib >=1.22 renamed it
+    new_iso(interchange_level=3)
 
     dirs = sorted(walk_dirs(e3), key=lambda d: (d.count("/"), d))
     for d in dirs:

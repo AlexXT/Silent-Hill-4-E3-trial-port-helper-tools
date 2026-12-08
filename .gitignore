@@ -1,0 +1,24 @@
+# Game data and build output must never be committed.
+*.iso
+*.bin
+*.BIN
+*.AFS
+*.SFD
+*.IRX
+*.IMG
+*.elf
+*.ELF
+*.exe
+*.dll
+*.state
+*.rdc
+*.log
+*.txt.bak
+*.bak
+
+# Local folders
+game/
+disc/
+build/
+*.ps2
+*.mcd
